@@ -437,6 +437,7 @@ internal fun webSearchProviderDisplayName(provider: String): String = when (prov
     "serper" -> "Serper"
     "tavily" -> "Tavily"
     "exa" -> "Exa"
+    "aimlapi" -> "AI/ML API"
     "searxng" -> "SearXNG"
     "duckduckgo" -> "DuckDuckGo"
     else -> "Brave Search"
@@ -551,6 +552,10 @@ class WebSearchToolProvider : ToolProvider {
                     put("error", "no_api_key")
                     put("provider", webSearchProviderDisplayName(provider))
                 }.toString()
+            }
+
+            if (provider == "aimlapi") {
+                return executeAimlApiWebSearch(query, numResults, apiKey)
             }
 
             if (provider == "exa") {
