@@ -42,7 +42,7 @@ Agora is an open-source Android client for using your own model accounts and end
 
 ## Features
 
-- **Providers:** OpenAI, ChatGPT Account, Anthropic, Google Gemini, DeepSeek, DeepSeek Account, Qwen/DashScope, OpenRouter, OpenCode Go, Groq, Ollama and Local llama.cpp. Custom endpoints support OpenAI-compatible, Google and Anthropic protocols.
+- **Providers:** OpenAI, ChatGPT Account, Anthropic, Google Gemini, DeepSeek, DeepSeek Account, Qwen/DashScope, OpenRouter, OpenCode Go, AI/ML API, Groq, Ollama and Local llama.cpp. Custom endpoints support OpenAI-compatible, Google and Anthropic protocols.
 - **Remote:** Connect to [Filo](https://github.com/newo-ether/filo) for Codex and Claude sessions. View native history, answer pending questions and follow reported plans and goals. Controls vary by session.
 - **Voice calls:** Streaming speech detection, transcription and read-aloud with interruption handling.
 - **Tree-structured conversations:** edit or regenerate earlier messages without discarding alternative branches.

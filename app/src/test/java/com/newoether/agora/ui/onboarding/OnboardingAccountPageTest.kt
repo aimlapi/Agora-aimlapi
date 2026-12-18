@@ -23,7 +23,7 @@ class OnboardingAccountPageTest {
     @Test fun accountsAndLocalPrecedeKeyBasedProviders() {
         assertEquals(listOf(Constants.PROVIDER_CHATGPT, Constants.PROVIDER_DEEPSEEK_ACCOUNT,
             Constants.PROVIDER_LOCAL), onboardingProviders.take(3))
-        assertEquals(12, onboardingProviders.distinct().size)
+        assertEquals(13, onboardingProviders.distinct().size)
         assertEquals(Constants.PROVIDER_OLLAMA, onboardingProviders.last())
     }
 
